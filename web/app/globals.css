@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "../styles/tokens.css";
+
+@layer base {
+  html {
+    font-family: var(--font-sans), system-ui, sans-serif;
+    color: var(--color-slate);
+    background-color: var(--color-white);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-size: var(--text-body);
+    line-height: var(--leading-body);
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Interactive pointer affordance (R-39) */
+  a[href],
+  button:not(:disabled),
+  summary,
+  select:not(:disabled),
+  label[for],
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]),
+  [role="switch"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  /* Visible keyboard focus indicator (R-32) */
+  :focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 2px;
+  }
+
+  /* Skip link */
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 100;
+    background: var(--color-navy);
+    color: var(--color-white);
+    padding: 0.75rem 1.25rem;
+    font-weight: 600;
+  }
+
+  .skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+  }
+}
+
+/* Editorial typography helper roles */
+.font-editorial-display {
+  font-family: var(--font-garamond), Georgia, "Times New Roman", serif;
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-tight);
+}
+
+.font-news-headline {
+  font-family: var(--font-newsreader), Georgia, serif;
+  line-height: var(--leading-editorial);
+  letter-spacing: -0.015em;
+}
+
+.font-meta-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+  font-size: var(--text-meta);
+  letter-spacing: var(--tracking-mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
