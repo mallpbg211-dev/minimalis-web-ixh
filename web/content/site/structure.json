@@ -1,0 +1,82 @@
+[
+  {
+    "id": "wali-kelas",
+    "role": "Wali Kelas IX-H",
+    "group": "wali",
+    "name": "[Nama Wali Kelas Menunggu Data Resmi]",
+    "period": "2026/2027",
+    "status": "placeholder"
+  },
+  {
+    "id": "ketua-kelas",
+    "role": "Ketua Kelas",
+    "group": "inti",
+    "name": "[Nama Ketua Kelas Menunggu Data Resmi]",
+    "period": "2026/2027",
+    "status": "placeholder"
+  },
+  {
+    "id": "wakil-ketua",
+    "role": "Wakil Ketua Kelas",
+    "group": "inti",
+    "name": "[Nama Wakil Ketua Menunggu Data Resmi]",
+    "period": "2026/2027",
+    "status": "placeholder"
+  },
+  {
+    "id": "sekretaris-1",
+    "role": "Sekretaris I",
+    "group": "inti",
+    "name": "[Nama Sekretaris I Menunggu Data Resmi]",
+    "period": "2026/2027",
+    "status": "placeholder"
+  },
+  {
+    "id": "sekretaris-2",
+    "role": "Sekretaris II",
+    "group": "inti",
+    "name": "[Nama Sekretaris II Menunggu Data Resmi]",
+    "period": "2026/2027",
+    "status": "placeholder"
+  },
+  {
+    "id": "bendahara-1",
+    "role": "Bendahara I",
+    "group": "inti",
+    "name": "[Nama Bendahara I Menunggu Data Resmi]",
+    "period": "2026/2027",
+    "status": "placeholder"
+  },
+  {
+    "id": "bendahara-2",
+    "role": "Bendahara II",
+    "group": "inti",
+    "name": "[Nama Bendahara II Menunggu Data Resmi]",
+    "period": "2026/2027",
+    "status": "placeholder"
+  },
+  {
+    "id": "seksi-keamanan",
+    "role": "Koordinator Ketertiban & Kebersihan",
+    "group": "seksi",
+    "name": "[Menunggu Data Resmi]",
+    "period": "2026/2027",
+    "status": "placeholder"
+  },
+  {
+    "id": "seksi-akademik",
+    "role": "Koordinator Akademik & Literasi",
+    "group": "seksi",
+    "name": "[Menunggu Data Resmi]",
+    "period": "2026/2027",
+    "status": "placeholder"
+  },
+  {
+    "id": "seksi-dokumentasi",
+    "role": "Koordinator Dokumentasi & Publikasi",
+    "group": "seksi",
+    "name": "[Menunggu Data Resmi]",
+    "period": "2026/2027",
+    "status": "placeholder"
+  }
+]
