@@ -1,0 +1,31 @@
+[
+  {
+    "id": "evt-pembukaan-arsip",
+    "slug": "persiapan-dokumentasi-semester-ixh",
+    "title": "[Contoh Agenda] Rapat Koordinasi Dokumentasi & Buku Kenangan Kelas IX-H",
+    "description": "Pertemuan pengurus kelas dan seksi dokumentasi untuk menyusun jadwal pengumpulan foto resmi, biodata yang disetujui, serta kalender kegiatan semester.",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-18",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "location": "Ruang Kelas IX-H [Menunggu Konfirmasi Jadwal]",
+    "organizer": "Pengurus Kelas IX-H",
+    "status": "scheduled",
+    "relatedArticleSlug": "peluncuran-portal-resmi-kelas-ix-h",
+    "isPlaceholder": true
+  },
+  {
+    "id": "evt-arsip-awal",
+    "slug": "pemetaan-struktur-dan-program-kerja",
+    "title": "[Contoh Agenda Selesai] Musyawarah Awal Pembentukan Pengurus Kelas IX-H",
+    "description": "Pemilihan perangkat kelas dan pembagian tugas koordinator bidang untuk tahun ajaran berjalan.",
+    "startDate": "2026-07-20",
+    "endDate": "2026-07-20",
+    "startTime": "09:00",
+    "endTime": "11:00",
+    "location": "Ruang Kelas IX-H",
+    "organizer": "Wali Kelas & Siswa IX-H",
+    "status": "completed",
+    "isPlaceholder": true
+  }
+]
