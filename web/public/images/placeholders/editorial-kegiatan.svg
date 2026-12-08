@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title-kegiatan">
+  <title id="title-kegiatan">Placeholder Dokumentasi Kegiatan Kelas IX-H</title>
+  <rect width="1200" height="800" fill="#FAF8F5"/>
+  <rect x="64" y="64" width="1072" height="672" fill="#FFFFFF" stroke="#3978B9" stroke-width="2"/>
+  <rect x="104" y="104" width="992" height="380" fill="#EAF1F8"/>
+  <circle cx="600" cy="294" r="110" fill="none" stroke="#17365D" stroke-width="3"/>
+  <circle cx="600" cy="294" r="70" fill="#17365D"/>
+  <text x="600" y="306" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#FFFFFF">IX-H</text>
+  <text x="104" y="555" font-family="Georgia, serif" font-size="40" fill="#17365D">Dokumentasi Kegiatan Kelas</text>
+  <text x="104" y="605" font-family="monospace" font-size="20" fill="#475569">[MENUNGGU UNGGAHAN FOTO RESMI DI MEDIA MANAGER]</text>
+</svg>
