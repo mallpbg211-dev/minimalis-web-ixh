@@ -1,0 +1,15 @@
+[Unit]
+Description=IX-H Official Class Website CMS & API Server
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/var/www/ixh/repo/server
+EnvironmentFile=/var/www/ixh/.env
+ExecStart=/usr/bin/node /var/www/ixh/repo/server/dist/index.js
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
