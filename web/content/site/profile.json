@@ -1,0 +1,24 @@
+{
+  "className": "Kelas IX-H",
+  "tagline": "Together We Learn, Together We Grow.",
+  "schoolName": "[Nama Sekolah Menunggu Konfirmasi Resmi]",
+  "academicYear": "2026/2027 [Menunggu Konfirmasi]",
+  "studentCount": 32,
+  "introduction": "Portal resmi Kelas IX-H yang mendokumentasikan identitas kelas, daftar anggota, struktur kepengurusan, agenda kegiatan, galeri dokumentasi, serta catatan berita yang telah diverifikasi oleh pengurus dan wali kelas.",
+  "vision": "[Visi resmi Kelas IX-H menunggu persetujuan wali kelas dan pengurus kelas.]",
+  "mission": [
+    "[Misi 1: Menunggu rumusan resmi dari kelas IX-H]",
+    "[Misi 2: Menunggu rumusan resmi dari kelas IX-H]",
+    "[Misi 3: Menunggu rumusan resmi dari kelas IX-H]"
+  ],
+  "history": [
+    {
+      "period": "Tahun Ajaran Berjalan",
+      "title": "Pembentukan Arsip Digital Kelas IX-H",
+      "description": "Inisiatif dokumentasi kegiatan, agenda, dan karya tulis kelas IX-H dalam satu portal publik yang terstruktur dan mudah diakses.",
+      "isPlaceholder": true
+    }
+  ],
+  "contactEmail": "admin@ixh.example.sch.id",
+  "isPlaceholder": true
+}
