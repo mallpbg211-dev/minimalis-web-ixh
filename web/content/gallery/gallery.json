@@ -1,0 +1,44 @@
+[
+  {
+    "id": "gal-01",
+    "title": "[Placeholder] Dokumentasi Kegiatan Akademik Kelas IX-H",
+    "category": "Akademik",
+    "date": "2026-12-08",
+    "caption": "Slot dokumentasi foto kegiatan belajar dan diskusi kelompok IX-H. Ganti dengan foto resmi yang telah mendapat persetujuan publikasi.",
+    "credit": "Dokumentasi Kelas IX-H",
+    "imageUrl": "/images/placeholders/editorial-akademik.svg",
+    "alt": "Ilustrasi placeholder bidang akademik kelas IX-H",
+    "width": 1200,
+    "height": 800,
+    "consentVerified": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "gal-02",
+    "title": "[Placeholder] Dokumentasi Kebersamaan & Kegiatan Kelas",
+    "category": "Kegiatan Kelas",
+    "date": "2026-12-08",
+    "caption": "Slot dokumentasi acara kebersamaan kelas IX-H. Unggah foto asli melalui Media Manager di Admin CMS.",
+    "credit": "Dokumentasi Kelas IX-H",
+    "imageUrl": "/images/placeholders/editorial-kegiatan.svg",
+    "alt": "Ilustrasi placeholder kegiatan kelas IX-H",
+    "width": 1200,
+    "height": 800,
+    "consentVerified": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "gal-03",
+    "title": "[Placeholder] Arsip Ruang Kelas & Karya Siswa",
+    "category": "Kebersamaan",
+    "date": "2026-12-08",
+    "caption": "Slot dokumentasi karya dan sudut literasi kelas IX-H.",
+    "credit": "Dokumentasi Kelas IX-H",
+    "imageUrl": "/images/placeholders/editorial-arsip.svg",
+    "alt": "Ilustrasi placeholder arsip karya siswa IX-H",
+    "width": 1200,
+    "height": 800,
+    "consentVerified": false,
+    "isPlaceholder": true
+  }
+]
